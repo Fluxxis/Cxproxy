@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>TG Web Mini App</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="noise"></div>
+
+  <main class="app fade-in">
+    <header class="topbar glass slide-down">
+      <div>
+        <div class="eyebrow">Telegram Mini App</div>
+        <h1>Proxy UI Demo</h1>
+      </div>
+      <button id="themeBtn" class="icon-btn" aria-label="Toggle theme">◐</button>
+    </header>
+
+    <section class="hero glass pop-in">
+      <div class="hero-copy">
+        <span class="badge pulse">Сессия сохраняется</span>
+        <h2>Красивый шаблон под Telegram Web</h2>
+        <p>Сделан в одной директории, с анимациями, адаптацией под тему Telegram и локальным сохранением состояния.</p>
+      </div>
+      <div class="hero-card floating">
+        <div class="status-dot"></div>
+        <div>
+          <strong id="sessionStatus">Новая сессия</strong>
+          <p id="userInfo">Пользователь не определён</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card glass rise-in">
+        <h3>Демо-панель</h3>
+        <label class="label">URL / строка</label>
+        <input id="proxyInput" class="input" type="text" placeholder="https://example.com" />
+        <label class="label">Заметка</label>
+        <textarea id="noteInput" class="textarea" placeholder="Твой текст сохранится между сессиями"></textarea>
+        <div class="actions">
+          <button id="saveBtn" class="btn btn-primary">Сохранить</button>
+          <button id="clearBtn" class="btn btn-ghost">Очистить</button>
+        </div>
+      </article>
+
+      <article class="card glass rise-in delay-1">
+        <h3>Текущие данные</h3>
+        <div class="stats">
+          <div class="stat"><span>Тема</span><strong id="themeLabel">auto</strong></div>
+          <div class="stat"><span>Платформа</span><strong id="platformLabel">web</strong></div>
+          <div class="stat"><span>CloudStorage</span><strong id="cloudLabel">проверка...</strong></div>
+        </div>
+        <pre id="debugBox" class="debug"></pre>
+      </article>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
